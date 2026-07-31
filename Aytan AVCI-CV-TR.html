@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aytan Avcı - Teknoloji Müdürü Özgeçmiş</title>
+    <!-- Tailwind CSS for styling -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        primary: '#1e3a8a', // Deep corporate blue
+                        secondary: '#3b82f6',
+                        dark: '#1e293b',
+                        light: '#f1f5f9'
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            background-color: #e2e8f0;
+            -webkit-print-color-adjust: exact !important;
+            print-color-adjust: exact !important;
+        }
+        
+        /* Print styles for saving as PDF */
+        @media print {
+            body { background-color: white; }
+            .cv-container { box-shadow: none !important; margin: 0 !important; max-width: 100% !important; width: 100% !important; padding: 0 !important; }
+            .print-hidden { display: none !important; }
+            
+            /* Keep grid side-by-side in print */
+            .print-grid { display: grid !important; grid-template-columns: repeat(3, minmax(0, 1fr)) !important; }
+            .print-col-1 { grid-column: span 1 / span 1 !important; }
+            .print-col-2 { grid-column: span 2 / span 2 !important; }
+            
+            /* Prevent sections from cutting in half */
+            section { break-inside: avoid; margin-bottom: 20px !important; }
+            .experience-item { break-inside: avoid; }
+            
+            @page { margin: 1cm; size: A4; }
+        }
+    </style>
+</head>
+<body class="py-10 text-slate-800 leading-normal">
+
+    <!-- Main CV Container -->
+    <div class="cv-container max-w-5xl mx-auto bg-white shadow-2xl overflow-hidden rounded-xl">
+        
+        <!-- HEADER SECTION -->
+        <header class="bg-primary text-white p-8 flex flex-col md:flex-row items-center md:items-start gap-6 relative overflow-hidden">
+            <!-- Background pattern decoration -->
+            <i class="fas fa-network-wired absolute -right-10 -top-10 text-9xl text-white opacity-10"></i>
+
+            <!-- Profile Picture -->
+            <div class="w-40 h-40 shrink-0 bg-white rounded-full border-4 border-white shadow-lg flex items-center justify-center overflow-hidden relative">
+                <img src="profil.jpg" alt="Aytan Avcı" onerror="this.style.display='none'; document.getElementById('fallback-icon').style.display='block';" class="w-full h-full object-cover absolute top-0 left-0 z-10">
+                <i id="fallback-icon" class="fas fa-user-tie text-7xl text-slate-300 z-0"></i>
+            </div>
+
+            <!-- Header Content -->
+            <div class="flex-1 text-center md:text-left z-10 mt-2 md:mt-0">
+                <h1 class="text-4xl md:text-5xl font-bold tracking-tight mb-2">AYTAN AVCI</h1>
+                <h2 class="text-xl md:text-2xl text-blue-200 font-semibold mb-1 leading-tight">Teknoloji Müdürü</h2>
+                <p class="text-sm md:text-base text-blue-100 font-medium mb-4">Yazılım Mimarisi • Mühendislik Liderliği • Kurumsal Yazılım • IoT • ERP</p>
+                
+                <div class="flex flex-wrap justify-center md:justify-start gap-x-6 gap-y-2 text-sm font-light mt-4">
+                    <span class="flex items-center gap-2"><i class="fas fa-map-marker-alt"></i> İstanbul, Türkiye</span>
+                    <span class="flex items-center gap-2"><i class="fas fa-phone"></i> +90 535 611 5860</span>
+                    <span class="flex items-center gap-2"><i class="fas fa-envelope"></i> aytanavci@windowslive.com</span>
+                    <span class="flex items-center gap-2"><i class="fab fa-linkedin"></i> linkedin.com/in/aytan-avci-946869234/</span>
+                    <span class="flex items-center gap-2"><i class="fas fa-globe"></i> portfolyo: aytan-avci.github.io/profile/</span>
+                </div>
+            </div>
+        </header>
+
+        <!-- TWO COLUMN LAYOUT -->
+        <div class="grid grid-cols-1 md:grid-cols-3 print-grid">
+            
+            <!-- LEFT COLUMN (Sidebar) -->
+            <div class="col-span-1 print-col-1 bg-light p-6 md:p-8 border-r border-slate-200">
+                
+                <!-- Core Competencies -->
+                <section class="mb-10">
+                    <h3 class="text-lg font-bold text-primary border-b-2 border-secondary pb-2 mb-4 uppercase flex items-center gap-2">
+                        <i class="fas fa-cogs"></i> Temel Yetkinlikler
+                    </h3>
+                    
+                    <div class="mb-4">
+                        <h4 class="text-sm font-semibold text-dark mb-2"><i class="fas fa-users-cog text-secondary mr-1"></i> Mühendislik Liderliği</h4>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="bg-white border border-slate-300 text-xs px-2 py-1 rounded shadow-sm text-primary font-bold">Mühendislik Liderliği</span>
+                            <span class="bg-white border border-slate-300 text-xs px-2 py-1 rounded shadow-sm">Takım Liderliği</span>
+                            <span class="bg-white border border-slate-300 text-xs px-2 py-1 rounded shadow-sm">Yazılım Teslimatı</span>
+                            <span class="bg-white border border-slate-300 text-xs px-2 py-1 rounded shadow-sm">Agile & Scrum</span>
+                            <span class="bg-white border border-slate-300 text-xs px-2 py-1 rounded shadow-sm">Paydaş Yönetimi</span>
+                            <span class="bg-white border border-slate-300 text-xs px-2 py-1 rounded shadow-sm">Disiplinlerarası İş Birliği</span>
+                            <span class="bg-white border border-slate-300 text-xs px-2 py-1 rounded shadow-sm">Proje Yönetimi</span>
+                        </div>
+                    </div>
+
+                    <div class="mb-4">
+                        <h4 class="text-sm font-semibold text-dark mb-2"><i class="fas fa-sitemap text-secondary mr-1"></i> Mimari & Analiz</h4>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="bg-white border border-slate-300 text-xs px-2 py-1 rounded shadow-sm font-semibold">Yazılım Mimarisi</span>
+                            <span class="bg-white border border-slate-300 text-xs px-2 py-1 rounded shadow-sm">Sistem Analizi</span>
+                            <span class="bg-white border border-slate-300 text-xs px-2 py-1 rounded shadow-sm">İş Analizi</span>
+                            <span class="bg-white border border-slate-300 text-xs px-2 py-1 rounded shadow-sm">Kurumsal Uygulamalar</span>
+                            <span class="bg-white border border-slate-300 text-xs px-2 py-1 rounded shadow-sm">ERP Entegrasyonu</span>
+                            <span class="bg-white border border-slate-300 text-xs px-2 py-1 rounded shadow-sm">IoT Platformları</span>
+                            <span class="bg-white border border-slate-300 text-xs px-2 py-1 rounded shadow-sm">Yapay Zekâ</span>
+                        </div>
+                    </div>
+
+                    <div class="mb-4">
+                        <h4 class="text-sm font-semibold text-dark mb-2"><i class="fas fa-laptop-code text-secondary mr-1"></i> Teknik Beceriler</h4>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="bg-white border border-slate-300 text-xs px-2 py-1 rounded shadow-sm">C#</span>
+                            <span class="bg-white border border-slate-300 text-xs px-2 py-1 rounded shadow-sm">.NET</span>
+                            <span class="bg-white border border-slate-300 text-xs px-2 py-1 rounded shadow-sm">ASP.NET Core</span>
+                            <span class="bg-white border border-slate-300 text-xs px-2 py-1 rounded shadow-sm">Python</span>
+                            <span class="bg-white border border-slate-300 text-xs px-2 py-1 rounded shadow-sm">SQL Server</span>
+                            <span class="bg-white border border-slate-300 text-xs px-2 py-1 rounded shadow-sm">PostgreSQL</span>
+                            <span class="bg-white border border-slate-300 text-xs px-2 py-1 rounded shadow-sm">REST API</span>
+                            <span class="bg-white border border-slate-300 text-xs px-2 py-1 rounded shadow-sm">Microservices</span>
+                            <span class="bg-white border border-slate-300 text-xs px-2 py-1 rounded shadow-sm">Docker</span>
+                            <span class="bg-white border border-slate-300 text-xs px-2 py-1 rounded shadow-sm">Redis</span>
+                            <span class="bg-white border border-slate-300 text-xs px-2 py-1 rounded shadow-sm">Git</span>
+                            <span class="bg-white border border-slate-300 text-xs px-2 py-1 rounded shadow-sm">CI/CD</span>
+                            <span class="bg-white border border-slate-300 text-xs px-2 py-1 rounded shadow-sm">Bulut</span>
+                            <span class="bg-white border border-purple-300 text-xs px-2 py-1 rounded shadow-sm font-bold text-purple-700">Yapay Zekâ</span>
+                            <span class="bg-white border border-slate-300 text-xs px-2 py-1 rounded shadow-sm">Makine Öğrenmesi</span>
+                            <span class="bg-white border border-slate-300 text-xs px-2 py-1 rounded shadow-sm">IoT</span>
+                            <span class="bg-white border border-slate-300 text-xs px-2 py-1 rounded shadow-sm">ERP</span>
+                            <span class="bg-white border border-slate-300 text-xs px-2 py-1 rounded shadow-sm font-semibold">Nebim V3</span>
+                            <span class="bg-white border border-slate-300 text-xs px-2 py-1 rounded shadow-sm">Agile</span>
+                            <span class="bg-white border border-slate-300 text-xs px-2 py-1 rounded shadow-sm">Scrum</span>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Certifications -->
+                <section class="mb-10">
+                    <h3 class="text-lg font-bold text-primary border-b-2 border-secondary pb-2 mb-4 uppercase flex items-center gap-2">
+                        <i class="fas fa-certificate"></i> Sertifikalar
+                    </h3>
+                    <div class="bg-white p-3 rounded shadow-sm border-l-4 border-secondary">
+                        <h4 class="font-bold text-sm">Cisco Cybersecurity Essentials</h4>
+                        <p class="text-xs text-slate-500 mb-1">Cisco | Aralık 2023</p>
+                        <p class="text-xs italic text-slate-600">Ağ güvenliği prensipleri, altyapı standartları ve güvenli yazılım ortamı mimarisi hakkında bilgi birikimi.</p>
+                    </div>
+                </section>
+
+                <!-- Education -->
+                <section class="mb-10">
+                    <h3 class="text-lg font-bold text-primary border-b-2 border-secondary pb-2 mb-4 uppercase flex items-center gap-2">
+                        <i class="fas fa-graduation-cap"></i> Eğitim
+                    </h3>
+                    <div class="mb-4">
+                        <h4 class="font-bold text-sm">Kapadokya Üniversitesi</h4>
+                        <p class="text-xs font-semibold">Önlisans, Bilgisayar Programcılığı</p>
+                        <p class="text-xs text-slate-500">2022 – 2024 | GANO: 3.0 / 4.0</p>
+                    </div>
+                    <div>
+                        <h4 class="font-bold text-sm">Yedikule Anadolu Lisesi</h4>
+                        <p class="text-xs font-semibold">Lise Diploması</p>
+                        <p class="text-xs text-slate-500">1994 – 1996</p>
+                    </div>
+                </section>
+
+                <!-- Languages -->
+                <section>
+                    <h3 class="text-lg font-bold text-primary border-b-2 border-secondary pb-2 mb-4 uppercase flex items-center gap-2">
+                        <i class="fas fa-globe"></i> Yabancı Dil
+                    </h3>
+                    <div>
+                        <div class="flex justify-between text-sm mb-1">
+                            <span class="font-semibold">İngilizce</span>
+                            <span class="text-xs text-slate-500">Pre-Intermediate (Teknik Okuma & Yazma)</span>
+                        </div>
+                        <div class="flex gap-1">
+                            <div class="h-2 w-1/5 bg-primary rounded"></div>
+                            <div class="h-2 w-1/5 bg-primary rounded"></div>
+                            <div class="h-2 w-1/5 bg-slate-300 rounded"></div>
+                            <div class="h-2 w-1/5 bg-slate-300 rounded"></div>
+                            <div class="h-2 w-1/5 bg-slate-300 rounded"></div>
+                        </div>
+                        <p class="text-xs mt-2 text-slate-600 italic">Teknik dokümantasyon okuma ve teknik ortamlarda iletişim kurma konusunda yetkin. Konuşma pratiklerini geliştirmeye devam ediyor.</p>
+                    </div>
+                </section>
+
+            </div>
+
+            <!-- RIGHT COLUMN (Main Content) -->
+            <div class="col-span-2 print-col-2 p-6 md:p-8">
+                
+                <!-- Professional Summary -->
+                <section class="mb-10">
+                    <h3 class="text-2xl font-bold text-primary mb-4 flex items-center gap-2">
+                        <i class="fas fa-user-tie text-secondary"></i> Profesyonel Özet
+                    </h3>
+                    <div class="bg-blue-50 p-5 rounded-lg border-l-4 border-primary text-sm leading-relaxed text-slate-700 shadow-sm">
+                        <p class="mb-3">Yazılım geliştirme takımlarına yön verme, kurumsal yazılım çözümleri tasarlama ve teknoloji projeleri teslim etme konusunda <strong>18 yıldan fazla</strong> deneyime sahip Teknoloji Müdürü ve Mühendislik Lideri.</p>
+                        <p class="mb-3 text-primary font-semibold">
+                            <i class="fas fa-check-circle text-secondary"></i> Yazılım Mimarisi, Çözüm Mimarisi, ERP Sistemleri (Nebim V3), Backend Sistemleri, IoT Platformları, Filo Yönetimi ve Yapay Zekâ entegrasyonlarında güçlü uzmanlık.
+                        </p>
+                        <p>İş hedeflerini Agile ve Scrum çerçeveleriyle mühendislik süreçlerine dönüştürme konusunda deneyimli. Backend mimarileri, mikroservisler, bulut yayılımları ve veri işleme süreçlerinde teknik yetkinliğini korurken; ürün yol haritaları, paydaş yönetimi, sistem analizi ve yazılım kalitesine odaklanır.</p>
+                    </div>
+                </section>
+
+                <!-- Key Achievements -->
+                <section class="mb-10">
+                    <h3 class="text-2xl font-bold text-primary mb-4 flex items-center gap-2 border-b border-slate-200 pb-3">
+                        <i class="fas fa-trophy text-secondary"></i> Önemli Başarılar
+                    </h3>
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-3 text-sm">
+                        <div class="bg-white p-3 rounded-lg border border-slate-200 shadow-sm flex items-start gap-2">
+                            <i class="fas fa-star text-amber-500 mt-1 shrink-0"></i>
+                            <span><strong>18+ Yıllık Sektör Deneyimi:</strong> Kurumsal yazılım projeleri, ERP uyarlamaları ve IoT platform mimarileri yönetimi.</span>
+                        </div>
+                        <div class="bg-white p-3 rounded-lg border border-slate-200 shadow-sm flex items-start gap-2">
+                            <i class="fas fa-star text-amber-500 mt-1 shrink-0"></i>
+                            <span><strong>Nebim V3 PSK Canlıya Alma:</strong> Perakende ve depo operasyonlarında Nebim V3 PSK için test, UAT, konfigürasyon ve canlıya geçiş süreçlerinin liderliği.</span>
+                        </div>
+                        <div class="bg-white p-3 rounded-lg border border-slate-200 shadow-sm flex items-start gap-2">
+                            <i class="fas fa-star text-amber-500 mt-1 shrink-0"></i>
+                            <span><strong>YZ & Telemetri Sistemleri:</strong> Büyük Veri ve Makine Öğrenmesi kullanarak kaza tespit algoritmaları ve sürücü davranış puanlama modelleri geliştirilmesi.</span>
+                        </div>
+                        <div class="bg-white p-3 rounded-lg border border-slate-200 shadow-sm flex items-start gap-2">
+                            <i class="fas fa-star text-amber-500 mt-1 shrink-0"></i>
+                            <span><strong>Uçtan Uca Yazılım Teslimatı:</strong> Sıfırdan filo yönetimi ve araç telemetri platformlarının mimarisinin oluşturulması ve canlıya alınması.</span>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Experience -->
+                <section class="mb-10">
+                    <h3 class="text-2xl font-bold text-primary mb-6 flex items-center gap-2 border-b border-slate-200 pb-3">
+                        <i class="fas fa-briefcase text-secondary"></i> Mesleki Deneyim
+                    </h3>
+                    
+                    <div class="space-y-6">
+                        
+                        <!-- Drivee Technology -->
+                        <div class="experience-item relative bg-white border border-slate-200 rounded-lg p-5 shadow-sm">
+                            <div class="flex flex-col md:flex-row md:justify-between md:items-baseline mb-1">
+                                <h4 class="text-lg font-bold text-dark leading-tight">Drivee Technology</h4>
+                                <span class="text-xs md:text-sm font-semibold text-secondary bg-blue-50 px-3 py-1 rounded mt-1 md:mt-0 border border-blue-100">Mayıs 2023 – Nisan 2026</span>
+                            </div>
+                            <h5 class="text-md font-semibold text-primary mb-3">Teknoloji Müdürü</h5>
+                            <ul class="list-none space-y-3 text-sm text-slate-700 leading-relaxed">
+                                <li class="flex items-start"><i class="fas fa-square text-[8px] text-secondary mt-1.5 mr-3"></i> <span>Yazılım mühendisliği ekiplerinde yazılım yaşam döngüsü (SDLC) süreçlerini, ürün yol haritası planlamasını, sprint yönetimini ve sürüm döngülerini yönetti.</span></li>
+                                <li class="flex items-start"><i class="fas fa-square text-[8px] text-secondary mt-1.5 mr-3"></i> <span>Gerçek zamanlı telemetri veri akışlarını işleyen Filo Yönetim Platformu ve Araç Telemetrisi IoT sisteminin mimarisini tasarladı ve canlıya aldı.</span></li>
+                                
+                                <li class="flex items-start"><i class="fas fa-square text-[8px] text-secondary mt-1.5 mr-3"></i> <span>Makine Öğrenmesi (ML) destekli <strong>Kaza Tespit Algoritması</strong> ve <strong>True Driving Score</strong> (Sürücü Puanlama) değerlendirme sisteminin yazılım geliştirme süreçlerine liderlik etti.</span></li>
+                                
+                                <li class="bg-purple-50 p-3 rounded border border-purple-200 flex items-start"><i class="fas fa-brain text-purple-600 mt-1 mr-3 text-base"></i> <span><strong>Yapay Zekâ & Veri Entegrasyonu:</strong> Kestirimci analitik sağlamak, yazılım güvenilirliğini artırmak ve temel platform özelliklerini desteklemek amacıyla dinamik telemetri veri setlerine YZ algoritmalarını entegre etti.</span></li>
+
+                                <li class="bg-blue-50 p-3 rounded border border-blue-100 flex items-start"><i class="fas fa-layer-group text-secondary mt-1 mr-3"></i> <span><strong>Backend Mimarisi & Liderlik:</strong> Mühendislere mentörlük yaparken backend mimari standartlarını, mikroservis tasarım kalıplarını, REST API protokollerini, CI/CD süreçlerini ve yazılım geliştirme pratiklerini kurdu.</span></li>
+                                <li class="flex items-start"><i class="fas fa-square text-[8px] text-secondary mt-1.5 mr-3"></i> <span>Proje takvimlerini ve ürün çıktılarını karşılamak için paydaşlar, tedarikçi ortaklar ve disiplinlerarası ekiplerle koordinasyon sağladı.</span></li>
+                            </ul>
+                        </div>
+
+                        <!-- ELLE Shoes -->
+                        <div class="experience-item relative bg-white border border-slate-200 rounded-lg p-5 shadow-sm">
+                            <div class="flex flex-col md:flex-row md:justify-between md:items-baseline mb-1">
+                                <h4 class="text-lg font-bold text-dark leading-tight">ELLE Shoes</h4>
+                                <span class="text-xs md:text-sm text-slate-600 font-medium bg-slate-100 px-3 py-1 rounded mt-1 md:mt-0 border border-slate-200"><i class="far fa-calendar-alt mr-1"></i> Mayıs 2018 – Ocak 2022</span>
+                            </div>
+                            <h5 class="text-md font-semibold text-slate-700 mb-2">Yazılım Geliştirme Proje Müdürü</h5>
+                            <ul class="list-none space-y-2 text-sm text-slate-700 leading-relaxed">
+                                <li class="flex items-start"><i class="fas fa-square text-[8px] text-slate-400 mt-1.5 mr-3"></i> <span>Nebim V3 PSK (Peşin Satış Karşılama) ERP yazılımının test, sistem konfigürasyonu, iş analizi, uyarlama, Kullanıcı Kabul Testleri (UAT) ve tüm canlıya geçiş süreçlerini yönetti.</span></li>
+                                <li class="flex items-start"><i class="fas fa-square text-[8px] text-slate-400 mt-1.5 mr-3"></i> <span>Perakende mağaza operasyonlarını, depo stok yönetimini, e-ticaret sistemlerini ve finans modüllerini bağlayan ERP entegrasyon projelerini yönetti.</span></li>
+                                <li class="flex items-start"><i class="fas fa-square text-[8px] text-slate-400 mt-1.5 mr-3"></i> <span>Proje takvimlerini ve operasyonel gereksinimleri korumak için harici yazılım tedarikçilerini, disiplinlerarası iş liderlerini ve yazılım ekiplerini koordine etti.</span></li>
+                            </ul>
+                        </div>
+
+                        <!-- OLGAR -->
+                        <div class="experience-item relative bg-white border border-slate-200 rounded-lg p-5 shadow-sm">
+                            <div class="flex flex-col md:flex-row md:justify-between md:items-baseline mb-1">
+                                <h4 class="text-lg font-bold text-dark leading-tight">OLGAR</h4>
+                                <span class="text-xs md:text-sm text-slate-600 font-medium bg-slate-100 px-3 py-1 rounded mt-1 md:mt-0 border border-slate-200"><i class="far fa-calendar-alt mr-1"></i> Kasım 2022 – Mayıs 2023</span>
+                            </div>
+                            <h5 class="text-md font-semibold text-slate-700 mb-3">IT Müdürü</h5>
+                            <ul class="list-none space-y-2 text-sm text-slate-700 leading-relaxed">
+                                <li class="flex items-start"><i class="fas fa-square text-[8px] text-slate-400 mt-1.5 mr-3"></i> <span>Kurumsal sistemler genelinde ERP migrasyonunu, sistem entegrasyonlarını ve altyapı güncellemelerini yönetti.</span></li>
+                                <li class="flex items-start"><i class="fas fa-square text-[8px] text-slate-400 mt-1.5 mr-3"></i> <span>BT operasyonlarında yazılım süreçlerini, operasyonel iş akışlarını ve teknoloji prosedürlerini iyileştirdi.</span></li>
+                                <li class="flex items-start"><i class="fas fa-square text-[8px] text-slate-400 mt-1.5 mr-3"></i> <span>Teknik ekip görevlerini koordine etti ve yönetim için üst düzey durum raporları ve iş zekası verileri hazırladı.</span></li>
+                            </ul>
+                        </div>
+
+                        <!-- Tahsilist -->
+                        <div class="experience-item relative bg-white border border-slate-200 rounded-lg p-5 shadow-sm">
+                            <div class="flex flex-col md:flex-row md:justify-between md:items-baseline mb-1">
+                                <h4 class="text-lg font-bold text-dark leading-tight">Tahsilist Yazılım A.Ş.</h4>
+                                <span class="text-xs md:text-sm text-slate-600 font-medium bg-slate-100 px-3 py-1 rounded mt-1 md:mt-0 border border-slate-200"><i class="far fa-calendar-alt mr-1"></i> Şubat 2022 – Kasım 2022</span>
+                            </div>
+                            <h5 class="text-md font-semibold text-slate-700 mb-2">Kıdemli Yazılım Geliştirici</h5>
+                            <p class="text-sm text-slate-700 leading-relaxed flex items-start"><i class="fas fa-square text-[8px] text-slate-400 mt-1.5 mr-3"></i> <span>C#, Python, SQL Server ve PostgreSQL kullanarak finansal yazılım uygulamaları için backend yazılım mimarileri tasarladı. Veritabanı sorgu performans optimizasyonlarını, güvenli yazılım geliştirme standartlarını ve ölçeklenebilir mikroservis entegrasyon kalıplarını yönetti.</span></p>
+                        </div>
+                        
+                        <!-- Previous Roles Accordion/Summary -->
+                        <div class="experience-item relative mt-4 bg-slate-50 border border-slate-200 rounded-lg p-5 shadow-sm">
+                            <h4 class="text-md font-bold text-slate-600 mb-3 border-b border-slate-200 pb-2">Önceki Mühendislik & Teknik Liderlik Rolleri</h4>
+                            <div class="flex flex-wrap gap-2 text-xs">
+                                <span class="bg-white border border-slate-300 px-3 py-1.5 rounded text-slate-600 shadow-sm"><strong>Camp Tekstil:</strong> BT Sistem Uzmanı (2017-2018)</span>
+                                <span class="bg-white border border-slate-300 px-3 py-1.5 rounded text-slate-600 shadow-sm"><strong>Freelance:</strong> Yazılım Geliştirici & Çözüm Mimarısı (2015-2016)</span>
+                                <span class="bg-white border border-slate-300 px-3 py-1.5 rounded text-slate-600 shadow-sm"><strong>Ant Optik:</strong> Yazılım Geliştirici (2011-2015)</span>
+                                <span class="bg-white border border-slate-300 px-3 py-1.5 rounded text-slate-600 shadow-sm"><strong>Atasun Optik:</strong> BT Destek Uzmanı (2008-2010)</span>
+                            </div>
+                        </div>
+
+                    </div>
+                </section>
+
+                <!-- Selected Projects -->
+                <section class="mb-6">
+                    <h3 class="text-2xl font-bold text-primary mb-4 flex items-center gap-2 border-b border-slate-200 pb-3">
+                        <i class="fas fa-project-diagram text-secondary"></i> Seçilmiş Projeler
+                    </h3>
+                    <div class="space-y-3 text-sm">
+                        <div class="bg-white p-4 rounded-lg border border-slate-200 shadow-sm">
+                            <div class="flex justify-between items-baseline mb-1">
+                                <h4 class="font-bold text-primary">Filo Yönetimi & Telemetri Platformu</h4>
+                                <span class="text-xs bg-slate-100 text-slate-600 px-2 py-0.5 rounded font-mono">IoT, C#, .NET, Python, PostgreSQL, Docker</span>
+                            </div>
+                            <p class="text-slate-700 text-xs mb-1">Gerçek zamanlı IoT sensör veri akışlarını işleyen uçtan uca araç telemetrisi ve filo yönetim platformunun mimarisini kurdu ve teslim etti.</p>
+                            <p class="text-xs text-secondary font-semibold">İş Değeri: Filo görünürlüğü, operasyonel verimlilik ve araç takip güvenilirliği artırıldı.</p>
+                        </div>
+
+                        <div class="bg-white p-4 rounded-lg border border-slate-200 shadow-sm">
+                            <div class="flex justify-between items-baseline mb-1">
+                                <h4 class="font-bold text-primary">Kaza Tespit YZ & "True Driving Score"</h4>
+                                <span class="text-xs bg-slate-100 text-slate-600 px-2 py-0.5 rounded font-mono">AI/ML, Python, Big Data, Microservices</span>
+                            </div>
+                            <p class="text-slate-700 text-xs mb-1">Telemetri parametrelerine dayalı gerçek zamanlı darbe tespiti ve sürücü davranışı puanlaması için makine öğrenmesi modelleri geliştirdi.</p>
+                            <p class="text-xs text-secondary font-semibold">İş Değeri: Sürücü güvenliği değerlendirmesi geliştirildi ve kaza olay tespiti otomatikleştirildi.</p>
+                        </div>
+
+                        <div class="bg-white p-4 rounded-lg border border-slate-200 shadow-sm">
+                            <div class="flex justify-between items-baseline mb-1">
+                                <h4 class="font-bold text-primary">Nebim V3 PSK Kurumsal Canlıya Alma</h4>
+                                <span class="text-xs bg-slate-100 text-slate-600 px-2 py-0.5 rounded font-mono">Nebim V3 PSK, ERP Entegrasyonu, SQL Server</span>
+                            </div>
+                            <p class="text-slate-700 text-xs mb-1">Perakende ve lojistik kanallarında Nebim V3 PSK'nın test, sistem konfigürasyonu, UAT ve canlıya geçiş süreçlerini yönetti.</p>
+                            <p class="text-xs text-secondary font-semibold">İş Değeri: Peşin satış işlemleri, mağaza operasyonları ve depo-finans veri senkronizasyonu optimize edildi.</p>
+                        </div>
+                    </div>
+                </section>
+
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>
